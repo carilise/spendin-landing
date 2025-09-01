@@ -1,0 +1,134 @@
+<div
+  x-data="{ active: 'with' }"
+  class="bg-white min-h-screen px-6 py-12 md:px-20 space-y-12"
+>
+  <!-- Header -->
+  <div class="md:text-center space-y-2">
+    <h3 class="text-[#7C5CFC] uppercase text-sm font-semibold">
+      INCREASE PRODUCTIVITY
+    </h3>
+    <h1 class="text-2xl md:text-3xl font-bold text-[#040815]">
+      Reduce Time in Doing Manual Work Managing Expenses
+    </h1>
+  </div>
+
+  <!-- Toggle Buttons -->
+  <div class="flex justify-center gap-4">
+    <button
+      @click="active = 'with'"
+      :class="active === 'with' ? 'bg-[#7C5CFC] text-white' : 'bg-gray-200 text-gray-700'"
+      class="px-6 py-2 rounded-full text-sm font-semibold transition"
+    >
+      With Spend.in
+    </button>
+    <button
+      @click="active = 'without'"
+      :class="active === 'without' ? 'bg-[#7C5CFC] text-white' : 'bg-gray-200 text-gray-700'"
+      class="px-6 py-2 rounded-full text-sm font-semibold transition"
+    >
+      Without Spend.in
+    </button>
+  </div>
+
+  <!-- With Spend.in -->
+  <div
+    x-show="active === 'with'"
+    x-transition
+    class="grid md:grid-cols-2 gap-12 items-center"
+  >
+    <div class="space-y-4">
+      <h3 class="text-black font-bold">
+        Track Business Expenses until its Milisecond
+      </h3>
+      <div class="mt-8 flex flex-col space-y-4 text-left">
+        <div class="flex items-start gap-3">
+          <img
+            src="src/img/tick-circle.png"
+            alt="Checkmark"
+            class="w-6 h-6 mt-1 flex-shrink-0"
+          />
+          <p class="text-gray-600">
+            Analyze your business cost easily with group transaction thorough
+            tagging feature.
+          </p>
+        </div>
+        <div class="flex items-start gap-3">
+          <img
+            src="src/img/tick-circle.png"
+            alt="Checkmark"
+            class="w-6 h-6 mt-1 flex-shrink-0"
+          />
+          <p class="text-gray-600">
+            Add more than one card for payment. Integrated with 50+ payment
+            methods and support bulk payment.
+          </p>
+        </div>
+        <div class="flex items-start gap-3">
+          <img
+            src="src/img/tick-circle.png"
+            alt="Checkmark"
+            class="w-6 h-6 mt-1 flex-shrink-0"
+          />
+          <p class="text-gray-600">
+            Arrange your business expenses by date, name, etc., with just one
+            click.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="bg-white rounded-xl shadow-md p-6">
+      <img src="src/img/Success_Stories2.png" alt="Success Chart" />
+    </div>
+  </div>
+
+  <!-- Without Spend.in -->
+  <div
+    x-show="active === 'without'"
+    x-transition
+    class="grid md:grid-cols-2 gap-12 items-center"
+  >
+    <div class="space-y-4">
+      <h3 class="text-black font-bold">
+        Track Business Expenses until its Milisecond
+      </h3>
+      <div class="mt-8 flex flex-col space-y-4 text-left">
+        <div class="flex items-start gap-3">
+          <img
+            src="src/img/close-circle.png"
+            alt="Cross"
+            class="w-6 h-6 mt-1 flex-shrink-0"
+          />
+          <p class="text-gray-600">
+            Complex recording process due to every administrative file in a
+            different place.
+          </p>
+        </div>
+        <div class="flex items-start gap-3">
+          <img
+            src="src/img/close-circle.png"
+            alt="Cross"
+            class="w-6 h-6 mt-1 flex-shrink-0"
+          />
+          <p class="text-gray-600">
+            Need more effort to pay manually one by one invoice because there is
+            no payment accommodation.
+          </p>
+        </div>
+        <div class="flex items-start gap-3">
+          <img
+            src="src/img/close-circle.png"
+            alt="Cross"
+            class="w-6 h-6 mt-1 flex-shrink-0"
+          />
+          <p class="text-gray-600">
+            Manual data arranging needs a long time because the different
+            months/years are not in the same place.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="bg-white rounded-xl shadow-md p-6">
+      <img src="src/img/Success_Stories.png" alt="Failure Chart" />
+    </div>
+  </div>
+</div>

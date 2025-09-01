@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Challenge2 FigmaToCode</title>
+    <link rel="icon" href="src/img/icon.png" type="image/png" />
+
+    <!-- Tailwind CSS -->
+    <link href="dist/output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="tailwind.css" />
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- Alpine.js -->
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+
+    <!-- Ton script JS -->
+    <script src="src/js/script.js" defer></script>
+
+    <script defer>
+      document.addEventListener("DOMContentLoaded", () => {
+        const menuToggle = document.getElementById("menu-toggle");
+        const menuClose = document.getElementById("menu-close");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const scrollBar = document.getElementById("scroll-progress");
+
+        // Ouvrir le menu
+        if (menuToggle && mobileMenu) {
+          menuToggle.addEventListener("click", () => {
+            mobileMenu.classList.remove("-translate-x-full");
+          });
+        }
+
+        // Fermer le menu
+        if (menuClose && mobileMenu) {
+          menuClose.addEventListener("click", () => {
+            mobileMenu.classList.add("-translate-x-full");
+          });
+        }
+
+        // Barre de progression scroll
+        if (scrollBar) {
+          window.addEventListener("scroll", () => {
+            const scrollY = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (scrollY / docHeight) * 100;
+            scrollBar.style.width = `${progress}%`;
+          });
+        }
+
+        window.scrollToTop = function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+
+        window.scrollToSection = function (id) {
+          const el = document.getElementById(id);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth" });
+            if (mobileMenu) mobileMenu.classList.add("-translate-x-full");
+          }
+        };
+      });
+    </script>
+  </head>
+
+  <body class="bg-[#0F172A] text-white">
+    <!-- Ellipses -->
+    <img
+      src="src/img/eclipse_bas.png"
+      class="absolute bottom-0 left-0 w-[180px] h-[180px] sm:w-[250px] sm:h-[250px] md:w-[350px] md:h-[350px]"
+      alt="Ellipse Left Bottom"
+    />
+    <img
+      src="src/img/eclipse_haut.png"
+      class="absolute top-0 right-0 w-[180px] h-[180px] sm:w-[250px] sm:h-[250px] md:w-[350px] md:h-[350px]"
+      alt="Ellipse Right Top"
+    />
+
+    <!-- Header -->
+    <section id="header"></section>
+
+    <!-- Hero Section -->
+    <section
+      id="heroSection"
+      class="overflow-hidden md:max-h-[105vh] max-h-[64vh]"
+    ></section>
+    <!-- section benefits1 -->
+    <section id="benefit-v1" class="bg-white"></section>
+
+    <!-- section benefits2 -->
+    <section id="benefit-v2" class="bg-white"></section>
+
+    <!-- section how-it-works1 -->
+    <section id="how-it-works-v1"></section>
+
+    <!-- section how-it-works2 -->
+    <section id="how-it-works-v2"></section>
+
+    <!-- section success-stories -->
+    <section id="success-stories"></section>
+
+    <!-- section testimonials -->
+    <section id="testimonials"></section>
+
+    <!-- section pricing -->
+    <section id="pricing" class="bg-white"></section>
+
+    <!-- section call-to-action -->
+    <section id="call-to-action"></section>
+
+    <!-- section footer -->
+    <section id="footer"></section>
+  </body>
+</html>
