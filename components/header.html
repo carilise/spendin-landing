@@ -1,5 +1,5 @@
 <!-- Navbar -->
-<header class="relative z-2 sticky top-0 z-30 w-full border-b border-gray-700 backdrop-blur-sm text-white">
+<header class="relative z-30 sticky top-0 w-full border-b border-gray-700 backdrop-blur-sm text-white">
   <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
     <!-- Logo -->
     <a href="#" onclick="scrollToTop()" class="flex items-center gap-2">
@@ -9,6 +9,7 @@
 
     <!-- Desktop Menu -->
     <nav class="hidden lg:flex gap-6 items-center">
+      <!-- Products Dropdown -->
       <div class="relative group">
         <button class="flex items-center gap-1 hover:text-[#8B5CF6] transition">
           Products
@@ -16,13 +17,19 @@
             <path d="M6 9l6 6 6-6" />
           </svg>
         </button>
-        <div class="absolute top-full left-0 mt-2 w-40 bg-white text-black shadow-lg rounded-lg py-2 hidden group-hover:block z-50">
-          <a href="#benefit-v1" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Drop 1</a>
+        <div class="absolute top-full left-0 mt-2 w-56 bg-white text-black shadow-lg rounded-lg py-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-1 transform transition-all duration-300 z-50">
+          <a href="#digital-marketing" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Digital Marketing</a>
+          <a href="#automation-tools" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Automation Tools</a>
+          <a href="#analytics" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Analytics</a>
+          <a href="#integrations" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Integrations</a>
         </div>
       </div>
+
       <a href="#benefit-v1" class="hover:text-[#8B5CF6] transition">Benefits</a>
       <a href="#how-it-works-v1" class="hover:text-[#8B5CF6] transition">How It Works</a>
       <a href="#pricing" class="hover:text-[#8B5CF6] transition">Pricing</a>
+
+      <!-- Company Dropdown -->
       <div class="relative group">
         <button class="flex items-center gap-1 hover:text-[#8B5CF6] transition">
           Company
@@ -30,8 +37,11 @@
             <path d="M6 9l6 6 6-6" />
           </svg>
         </button>
-        <div class="absolute top-full left-0 mt-2 w-40 bg-white text-black shadow-lg rounded-lg py-2 hidden group-hover:block z-50">
-          <a href="#about_us" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Drop 1</a>
+        <div class="absolute top-full left-0 mt-2 w-56 bg-white text-black shadow-lg rounded-lg py-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-1 transform transition-all duration-300 z-50">
+          <a href="#about_us" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">About Us</a>
+          <a href="#team" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Our Team</a>
+          <a href="#careers" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Careers</a>
+          <a href="#contact" class="block px-4 py-2 text-sm hover:text-[#8B5CF6]">Contact</a>
         </div>
       </div>
     </nav>
@@ -43,7 +53,7 @@
     </div>
 
     <!-- Mobile Toggle -->
-    <button id="menu-toggle" class="lg:hidden text-white text-xl  z-10">
+    <button id="menu-toggle" class="lg:hidden text-white text-xl z-10">
       <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
         <path d="M4 6h16M4 12h16M4 18h16" />
       </svg>
@@ -68,15 +78,11 @@
   </div>
 
   <div class="px-6 py-6 flex flex-col gap-6 text-xl">
-    <button onclick="scrollToSection('benefit1st')" class="text-left hover:text-[#8B5CF6]">Products</button>
-    <button onclick="scrollToSection('benefit1st')" class="text-left hover:text-[#8B5CF6]">Benefits</button>
-    <button onclick="scrollToSection('howItWorks1st')" class="text-left hover:text-[#8B5CF6]">How It Works</button>
+    <button onclick="scrollToSection('digital-marketing')" class="text-left hover:text-[#8B5CF6]">Products</button>
+    <button onclick="scrollToSection('benefit-v1')" class="text-left hover:text-[#8B5CF6]">Benefits</button>
+    <button onclick="scrollToSection('how-it-works-v1')" class="text-left hover:text-[#8B5CF6]">How It Works</button>
     <button onclick="scrollToSection('pricing')" class="text-left hover:text-[#8B5CF6]">Pricing</button>
     <button onclick="scrollToSection('about_us')" class="text-left hover:text-[#8B5CF6]">Company</button>
     <button class="w-full text-center px-4 py-2 text-white font-bold text-lg rounded-full border-2 border-white hover:scale-105 hover:border-[#7C5CF6] transition">Get Demo</button>
   </div>
 </div>
-
-
-
-
